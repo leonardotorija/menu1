@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú Antojitos Torija</title>
+  <style>
+    :root {
+      --bg: #fff8f5;
+      --card: #ffffff;
+      --text: #2c2c2c;
+      --muted: #666;
+      --primary: #b43e2a;
+      --accent: #f1c40f;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+   header {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      position: relative;
+    }
+
+    header img {
+      width: 150px;
+      height: auto;
+      border-radius: 50%;
+      margin-bottom: 1px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      padding: 1rem;
+      text-decoration: none;
+      color: var(--primary);
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #ffe9e5;
+      border-radius: 5px;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.02);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0;
+      color: var(--primary);
+    }
+
+    .card-content p {
+      margin: 8px 0;
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #f5f5f5;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+    <header>
+
+    <img src="menu/Logo.jpg" alt="Logo Ant">
+    <h1>Antojitos Torija</h1>
+    <p>Un mundo de sabor a tu paladar</p>
+    <p>MENU</p>
+  </header>
+  <main class="menu">
+    <!-- Entradas -->
+    <div class="card" id="entradas">
+      <img src="menu/Taco.jpg" alt="Tacos">
+      <div class="card-content">
+        <h3>Tacos</h3>
+        <p>Tacos de Cochito,Barbacoa,Cabeza De Puerco,Molida,Chicharon</p>
+        <div class="price">$15 MXN</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="menu/Empanada.jpg" alt="Empanadas">
+      <div class="card-content">
+        <h3>Empanadas</h3>
+        <p>maza</p>
+        <div class="price">$25 MXN</div>
+      </div>
+    </div>
+   <div class="card">
+      <img src="menu/Pozol.jpg" alt="Pozol">
+      <div class="card-content">
+        <h3>Pozol</h3>
+        <p>echo de masa</p>
+        <div class="price">$25 MXN</div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="menu/Tostada.jpg" alt="Tostada">
+      <div class="card-content">
+        <h3>Tostada</h3>
+        <p>Pollo y Cochito</p>
+        <div class="price">$20 MXN</div>
+      </div>
+    </div>
+    <div class="card" id="postres">
+      <img src="menu/suiza.jpg" alt="Suiza">
+      <div class="card-content">
+        <h3>Suiza</h3>
+        <p>Clasico</p>
+        <div class="price">$35 MXN</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="menu/Hamburguesa.jpg" alt="Hamburguesa">
+      <div class="card-content">
+        <h3>Hamburguesa</h3>
+        <p>pan</p>
+        <div class="price">$60 MXN</div>
+      </div>
+    </div>
+
+    <!-- Bebidas -->
+    <div class="card" id="bebidas">
+      <img src="menu/o.jpg" alt="Agua fresca">
+      <div class="card-content">
+        <h3>Aguas frescas</h3>
+        <p>Horchata, jamaica o limón con chía.</p>
+        <div class="price">$20 MXN</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="menu/pozol Blanco.jpg" alt="pozol Blanco">
+      <div class="card-content">
+        <h3>Pozol Blanco</h3>
+        <p>Preparado con masa</p>
+        <div class="price">$25 MXN</div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© Antojitos Torija desde 1990</p>
+  </footer>
+
+</body>
+</html>
